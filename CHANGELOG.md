@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.4 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [4e6a0ae](https://github.com/corejslib/app-telegram/commit/4e6a0ae); 👬 zdm)
+
+Compare with the previous release: [v1.1.3...v1.1.4](https://github.com/corejslib/app-telegram/compare/v1.1.3...v1.1.4)
+
 ### v1.1.3 (2026-11-21)
 
 **Other changes**:
