@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.5 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix cluster events forwarding (● [1f070f9](https://github.com/corejslib/app-telegram/commit/1f070f9); 👬 zdm)
+
+Compare with the previous release: [v1.1.4...v1.1.5](https://github.com/corejslib/app-telegram/compare/v1.1.4...v1.1.5)
+
 ### v1.1.4 (2026-11-30)
 
 **Other changes**:
