@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.6 (2026-12-10)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: simplify database event listener linking (● [100836d](https://github.com/corejslib/app-telegram/commit/100836d); 👬 zdm)
+
+Compare with the previous release: [v1.1.5...v1.1.6](https://github.com/corejslib/app-telegram/compare/v1.1.5...v1.1.6)
+
 ### v1.1.5 (2026-12-08)
 
 **Bug fixes**:
