@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.7 (2026-12-11)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: modernize telegram lifecycle variables and destroy return (● [f7d7801](https://github.com/corejslib/app-telegram/commit/f7d7801); 👬 zdm)
+
+Compare with the previous release: [v1.1.6...v1.1.7](https://github.com/corejslib/app-telegram/compare/v1.1.6...v1.1.7)
+
 ### v1.1.6 (2026-12-10)
 
 **Code refactoring**:
