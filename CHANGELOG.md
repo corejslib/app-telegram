@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.8 (2026-12-22)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update telegram webapp login url format (● [9a98367](https://github.com/corejslib/app-telegram/commit/9a98367); 👬 zdm)
+
+Compare with the previous release: [v1.1.7...v1.1.8](https://github.com/corejslib/app-telegram/compare/v1.1.7...v1.1.8)
+
 ### v1.1.7 (2026-12-11)
 
 **Code refactoring**:
