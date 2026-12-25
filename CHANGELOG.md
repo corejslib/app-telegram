@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.9 (2026-12-25)
+
+**Other changes**:
+
+- chore(metadata): update locale catalogs (● [67df502](https://github.com/corejslib/app-telegram/commit/67df502); 👬 zdm)
+
+Compare with the previous release: [v1.1.8...v1.1.9](https://github.com/corejslib/app-telegram/compare/v1.1.8...v1.1.9)
+
 ### v1.1.8 (2026-12-22)
 
 **Bug fixes**:
