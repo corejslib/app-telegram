@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: uk\n"
-"PO-Revision-Date: 2026-10-06T23:10:48.441Z\n"
+"PO-Revision-Date: 2026-12-25T17:22:07.01377002Z\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Search-Path: /lib/**\n"
 
@@ -96,7 +96,7 @@ msgstr "змінити мову спілкування"
 msgid "Change email"
 msgstr "Змінити email"
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:227:40
+#: ../../lib/components/telegram/bot/commands/settings/account.js:231:40
 msgid "Change email address"
 msgstr "Змінити адресу електронної пошти"
 
@@ -124,7 +124,7 @@ msgstr "Чат закрито"
 msgid "Command is unknown. Please, use commands from \"Menu\"."
 msgstr "Команда невідома. Будь ласка, використовуйте команди з \"Меню\"."
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:137:32
+#: ../../lib/components/telegram/bot/commands/settings/account.js:141:32
 msgid "Confirmation link is not valid. Please, try again."
 msgstr "Посилання для підтвердження недійсне. Будь ласка, спробуйте ще раз."
 
@@ -175,7 +175,7 @@ msgstr "редагувати свої контакти"
 msgid "Email"
 msgstr "Електронна пошта"
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:169:40
+#: ../../lib/components/telegram/bot/commands/settings/account.js:173:40
 msgid "Email address is not correct"
 msgstr "Адреса електронної пошти неправильна"
 
@@ -262,7 +262,7 @@ msgstr "Дозволи лише для читання"
 msgid "Refresh"
 msgstr "Оновити"
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:221:40
+#: ../../lib/components/telegram/bot/commands/settings/account.js:225:40
 msgid "Send confirmation email again"
 msgstr "Ще раз надіслати електронний лист із підтвердженням"
 
@@ -326,7 +326,7 @@ msgstr "Показати на карті"
 msgid "Sign in to \"${n}\" bot"
 msgstr "Увійдіть до бота \"${n}\""
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:255:32
+#: ../../lib/components/telegram/bot/commands/settings/account.js:259:32
 msgid "Sign out"
 msgstr "Вийти"
 
@@ -339,11 +339,11 @@ msgstr "Сталася помилка. Будь ласка, спробуйте �
 msgid "Telegram bot creator"
 msgstr "Творець бота Telegram"
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:194:44
+#: ../../lib/components/telegram/bot/commands/settings/account.js:198:44
 msgid "This email address is already used by the other user"
 msgstr "Ця електронна адреса вже використовується іншим користувачем"
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:181:48
+#: ../../lib/components/telegram/bot/commands/settings/account.js:185:48
 msgid "This email address is not registered"
 msgstr "Ця електронна адреса не зареєстрована"
 
@@ -351,7 +351,7 @@ msgstr "Ця електронна адреса не зареєстрована"
 msgid "This is notifications bot. It doesn't support any additional commands."
 msgstr "Це бот для сповіщень. Він не підтримує жодних додаткових команд."
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:215:24
+#: ../../lib/components/telegram/bot/commands/settings/account.js:219:24
 msgid ""
 "To complete sign in, please, click the link I just sent to your email address.\n"
 "If you didn't receive email in several minutes, you can send it again."
@@ -363,7 +363,7 @@ msgstr ""
 msgid "To reply, please, go to the chat."
 msgstr "Щоб відповісти, будь ласка, зайдіть в чат."
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:207:24
+#: ../../lib/components/telegram/bot/commands/settings/account.js:211:24
 msgid "To sign in, please, enter your email address"
 msgstr "Щоб увійти, введіть свою адресу електронної пошти"
 
@@ -384,7 +384,7 @@ msgstr ""
 "Напишіть мені повідомлення.\n"
 "Щоб вийти з чату, скористайтеся кнопкою \"Меню\"."
 
-#: ../../lib/components/telegram/bot/commands/settings/account.js:264:24
+#: ../../lib/components/telegram/bot/commands/settings/account.js:268:24
 msgid "You are signed in as"
 msgstr "Ви ввійшли як"
 
